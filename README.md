@@ -1,12 +1,10 @@
-## Sobre Mi 🍃
+# Sobre Mi 🍃
 
-# Holaa soy Fátima de los Ángeles Canizález López 
+## Holaa soy Fátima de los Ángeles Canizález López 
 
-Soy estudiante de primer año de Ingeniería Informática en la UCA y me gustan muchisimo los videojuegos, lo que junto a mi curiosidad y ganas de aprender me motivaron a escoger esta carrera. Tengo un poco de conocimiento previo en programación
+Soy estudiante de Ingeniería Informática en la UCA y acabo de comenzar mi primer año, estoy muy emocionada con la carrera porque llevo años deseando estudiar Info, desde pequeña he sido muy fanatica de los videojuegos y la tecnología en general, además de que siempre he sentido curiosidad por el funcionamiento de las cosas y el mundo de la programación, tengo poca experiencia y no tanto conocimiento previo como me gustaria pero me entusiasma muchisimo aprender sobre todo este mundo.
 
-## Interesting Facts
-- Me encantan las matemáticas
-- Escucho
+##
 
 
 <!--
